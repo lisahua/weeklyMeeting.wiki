@@ -1,1 +1,1 @@
-ssh -i "lisahua.pem" root@ec2-54-86-87-54.compute-1.amazonaws.com
+ssh -i "lisahua.pem" ubuntu@ec2-54-86-87-54.compute-1.amazonaws.com
