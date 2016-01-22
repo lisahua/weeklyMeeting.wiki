@@ -1,0 +1,1 @@
+ssh -i lisahua.pem ubuntu@ec2-54-175-158-17.compute-1.amazonaws.com
